@@ -1,0 +1,51 @@
+{
+  "workoutName": "[正豪] W3 週末馬拉松配速 - 16K MP配速",
+  "description": "臺北馬拉松（全馬）｜正豪｜週末 16K @4:55/KM-4:50/KM",
+  "sportType": {
+    "sportTypeId": 1,
+    "sportTypeKey": "running",
+    "displayOrder": 1
+  },
+  "workoutSegments": [
+    {
+      "segmentOrder": 1,
+      "sportType": {
+        "sportTypeId": 1,
+        "sportTypeKey": "running",
+        "displayOrder": 1
+      },
+      "workoutSteps": [
+        {
+          "type": "ExecutableStepDTO",
+          "stepId": null,
+          "stepOrder": 1,
+          "stepType": {
+            "stepTypeId": 3,
+            "stepTypeKey": "interval",
+            "displayOrder": 3
+          },
+          "childStepId": null,
+          "description": "16K 比賽配速 | @4:55-4:50/KM",
+          "endCondition": {
+            "conditionTypeId": 3,
+            "conditionTypeKey": "distance",
+            "displayOrder": 3,
+            "displayable": true
+          },
+          "endConditionValue": 16000.0,
+          "preferredEndConditionUnit": {
+            "unitKey": "kilometer"
+          },
+          "targetType": {
+            "workoutTargetTypeId": 6,
+            "workoutTargetTypeKey": "pace.zone",
+            "displayOrder": 6
+          },
+          "targetValueOne": 3.3898,
+          "targetValueTwo": 3.4483,
+          "zoneNumber": null
+        }
+      ]
+    }
+  ]
+}
